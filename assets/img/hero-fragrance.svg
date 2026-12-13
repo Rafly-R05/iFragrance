@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="760" viewBox="0 0 720 760" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Koleksi botol parfum</title>
+  <desc id="desc">Tiga botol parfum dengan warna lembut untuk ilustrasi halaman iFragrance.</desc>
+  <defs>
+    <linearGradient id="glass-sage" x1="258" y1="355" x2="466" y2="698" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8D9CE"/><stop offset=".48" stop-color="#A9C3B4"/><stop offset="1" stop-color="#829F90"/>
+    </linearGradient>
+    <linearGradient id="glass-sand" x1="62" y1="470" x2="285" y2="691" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8C5AF"/><stop offset="1" stop-color="#B69D82"/>
+    </linearGradient>
+    <linearGradient id="glass-rose" x1="431" y1="485" x2="657" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EACBD0"/><stop offset="1" stop-color="#C99FA6"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="300" y1="215" x2="421" y2="308" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27483A"/><stop offset="1" stop-color="#13261E"/>
+    </linearGradient>
+    <filter id="shadow" x="18" y="170" width="694" height="582" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="background"/><feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="alpha"/>
+      <feOffset dy="18"/><feGaussianBlur stdDeviation="17"/><feComposite in2="alpha" operator="out"/><feColorMatrix values="0 0 0 0 0.13 0 0 0 0 0.17 0 0 0 0 0.14 0 0 0 .2 0"/><feBlend in2="background" result="shadow"/>
+      <feBlend in="SourceGraphic" in2="shadow" result="shape"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- Botol samping kiri -->
+    <path d="M94 453c0-13 10-23 23-23h150c13 0 23 10 23 23v198c0 20-16 36-36 36H130c-20 0-36-16-36-36V453Z" fill="url(#glass-sand)"/>
+    <path d="M147 405h90v47h-90z" fill="#B69D82"/>
+    <path d="M137 378c0-9 7-16 16-16h78c9 0 16 7 16 16v29h-110v-29Z" fill="url(#cap)"/>
+    <path d="M112 482c0-5 4-9 9-9h140c5 0 9 4 9 9v9H112v-9Z" fill="#F6F0E7" fill-opacity=".9"/>
+    <path d="M116 510v115" stroke="#F9F1E7" stroke-opacity=".48" stroke-width="7" stroke-linecap="round"/>
+    <!-- Botol samping kanan -->
+    <path d="M433 472c0-13 10-23 23-23h154c13 0 23 10 23 23v179c0 20-16 36-36 36H469c-20 0-36-16-36-36V472Z" fill="url(#glass-rose)"/>
+    <path d="M488 424h90v48h-90z" fill="#C99FA6"/>
+    <path d="M478 397c0-9 7-16 16-16h78c9 0 16 7 16 16v29H478v-29Z" fill="url(#cap)"/>
+    <path d="M452 500c0-5 4-9 9-9h144c5 0 9 4 9 9v9H452v-9Z" fill="#FFF8F5" fill-opacity=".92"/>
+    <path d="M458 528v98" stroke="#FFF8F5" stroke-opacity=".52" stroke-width="7" stroke-linecap="round"/>
+    <!-- Botol utama -->
+    <path d="M252 370c0-18 15-33 33-33h150c18 0 33 15 33 33v282c0 22-18 40-40 40H292c-22 0-40-18-40-40V370Z" fill="url(#glass-sage)"/>
+    <path d="M305 307h110v64H305z" fill="#A9C3B4"/>
+    <path d="M286 234c0-12 10-22 22-22h104c12 0 22 10 22 22v77H286v-77Z" fill="url(#cap)"/>
+    <path d="M274 423c0-7 6-13 13-13h146c7 0 13 6 13 13v16H274v-16Z" fill="#FBF8F2" fill-opacity=".96"/>
+    <path d="M283 462v158" stroke="#F7FBF7" stroke-opacity=".54" stroke-width="9" stroke-linecap="round"/>
+    <path d="M433 469v150" stroke="#617D6D" stroke-opacity=".18" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

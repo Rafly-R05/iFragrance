@@ -1,0 +1,16 @@
+# Local and deployment secrets
+config/config.local.php
+config/*.local.php
+storage/
+uploads/payment-proof/
+*.zip
+
+# Runtime and editor files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+*.log
+Thumbs.db
+Desktop.ini
